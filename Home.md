@@ -57,7 +57,7 @@ Change directory to the systems directory your Foundry VTT Data folder and creat
 Linux or OS X
 
 cd <foundry_data_folder>/systems
-ln -s <repository_directory>/system ac2d20
+ln -s <repository_directory>/system cc2d20
 
 Windows
 
