@@ -66,7 +66,7 @@ mklink /d cc2d20 <reposity_directory>\system
 
 Run Foundry VTT
 
-Once the above steps are completed you should be able to run Foundry VTT and create a new World for the ac2d20 as you would for any other system.
+Once the above steps are completed you should be able to run Foundry VTT and create a new World for the cc2d20 as you would for any other system.
 Development Workflow
 
 Within the repository you can run the following to compile the system and then watch files for changes:
